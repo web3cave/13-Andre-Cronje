@@ -1,8 +1,208 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom">
-    <id>urn:2026-12-06T15:22:28.495Z</id>
+    <id>urn:2026-12-07T18:43:53.083Z</id>
     <title>web3::cave</title>
-    <updated>2026-12-06T15:22:28.495Z</updated>
+    <updated>2026-12-07T18:43:53.083Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="index.html"/>
+    <entry>
+        <title type="html"><![CDATA[Bitcoin and Ethereum Developers Accelerate Quantum Proof Security]]></title>
+        <id>https://news.todayindefi.com/p/bitcoin-and-ethereum-developers-accelerate</id>
+        <link href="https://news.todayindefi.com/p/bitcoin-and-ethereum-developers-accelerate"/>
+        <updated>2026-12-07T08:00:34.000Z</updated>
+        <summary type="html"><![CDATA[The week’s biggest DeFi stories, hacks and launches, each with an official source.]]></summary>
+        <author>
+            <name>Today in DeFi</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[AI Found a Faster Attack on Crypto Keys: What to Do]]></title>
+        <id>https://news.todayindefi.com/p/ai-found-a-faster-attack-on-crypto</id>
+        <link href="https://news.todayindefi.com/p/ai-found-a-faster-attack-on-crypto"/>
+        <updated>2026-12-04T08:01:49.000Z</updated>
+        <summary type="html"><![CDATA[by Danger - Founder, Today in DeFi]]></summary>
+        <author>
+            <name>Today in DeFi</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Low-Risk 18% LP and 8% Fixed on Stables]]></title>
+        <id>https://news.todayindefi.com/p/low-risk-18-lp-and-8-fixed-on-stables</id>
+        <link href="https://news.todayindefi.com/p/low-risk-18-lp-and-8-fixed-on-stables"/>
+        <updated>2026-12-03T08:01:01.000Z</updated>
+        <summary type="html"><![CDATA[Selected picks across USD stables and ETH. APYs are current as of today — verify live before entering.]]></summary>
+        <author>
+            <name>Today in DeFi</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Extended $XTEN Claim, Variational $VAR Registration]]></title>
+        <id>https://news.todayindefi.com/p/extended-xten-claim-variational-var</id>
+        <link href="https://news.todayindefi.com/p/extended-xten-claim-variational-var"/>
+        <updated>2026-12-02T08:01:51.000Z</updated>
+        <summary type="html"><![CDATA[Today’s News Digest]]></summary>
+        <author>
+            <name>Today in DeFi</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[DeFi Tokens Rose 25%+ Last Week With Flows Improving]]></title>
+        <id>https://news.todayindefi.com/p/defi-tokens-rose-25-last-week-with</id>
+        <link href="https://news.todayindefi.com/p/defi-tokens-rose-25-last-week-with"/>
+        <updated>2026-12-01T08:01:02.000Z</updated>
+        <summary type="html"><![CDATA[What the on-chain data says about risk this week, and which projects are moving.]]></summary>
+        <author>
+            <name>Today in DeFi</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[USD1 Depegged by 6%, BNB Launching New Layer1]]></title>
+        <id>https://news.todayindefi.com/p/usd1-depegged-by-6-bnb-launching</id>
+        <link href="https://news.todayindefi.com/p/usd1-depegged-by-6-bnb-launching"/>
+        <updated>2026-11-30T08:27:07.000Z</updated>
+        <summary type="html"><![CDATA[The week’s biggest DeFi stories, hacks and launches, each with an official source.]]></summary>
+        <author>
+            <name>Today in DeFi</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[ETH Fell 27%. These 3 DeFi Projects Grew Anyway]]></title>
+        <id>https://news.todayindefi.com/p/eth-fell-27-these-3-defi-projects</id>
+        <link href="https://news.todayindefi.com/p/eth-fell-27-these-3-defi-projects"/>
+        <updated>2026-11-27T08:01:59.000Z</updated>
+        <summary type="html"><![CDATA[Subscribe for daily free DeFi news covering launches, tradable catalysts, and actionable farming opportunities.]]></summary>
+        <author>
+            <name>Today in DeFi</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Earn 25% LP APY and Lend For 12% on Low-risk Stables]]></title>
+        <id>https://news.todayindefi.com/p/earn-25-lp-apy-and-lend-for-12-on</id>
+        <link href="https://news.todayindefi.com/p/earn-25-lp-apy-and-lend-for-12-on"/>
+        <updated>2026-11-26T08:03:28.000Z</updated>
+        <summary type="html"><![CDATA[Selected picks across USD stables and ETH. APYs are current as of today — verify live before entering.]]></summary>
+        <author>
+            <name>Today in DeFi</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Ondo Perps Boosts Points, Arch Prime Pre-Deposits Live]]></title>
+        <id>https://news.todayindefi.com/p/ondo-perps-boosts-points-arch-prime</id>
+        <link href="https://news.todayindefi.com/p/ondo-perps-boosts-points-arch-prime"/>
+        <updated>2026-11-25T08:02:43.000Z</updated>
+        <summary type="html"><![CDATA[Today’s News Digest]]></summary>
+        <author>
+            <name>Today in DeFi</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Metric Captured 60% of $ANT IPO Volume While Cash Left Crypto]]></title>
+        <id>https://news.todayindefi.com/p/metric-captured-60-of-ant-ipo-volume</id>
+        <link href="https://news.todayindefi.com/p/metric-captured-60-of-ant-ipo-volume"/>
+        <updated>2026-11-24T08:03:04.000Z</updated>
+        <summary type="html"><![CDATA[What the on-chain data says about risk this week, and which projects are moving.]]></summary>
+        <author>
+            <name>Today in DeFi</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Variational Raised $110M, ChainFlip Hacked For $12M]]></title>
+        <id>https://news.todayindefi.com/p/variational-raised-110m-chainflip</id>
+        <link href="https://news.todayindefi.com/p/variational-raised-110m-chainflip"/>
+        <updated>2026-11-23T08:02:00.000Z</updated>
+        <summary type="html"><![CDATA[The week’s biggest DeFi stories, hacks and launches, each with an official source.]]></summary>
+        <author>
+            <name>Today in DeFi</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Metric’s PropAMM Earns >40% APR and Beat Arb Bots]]></title>
+        <id>https://news.todayindefi.com/p/metrics-propamm-earns-40-apr-and</id>
+        <link href="https://news.todayindefi.com/p/metrics-propamm-earns-40-apr-and"/>
+        <updated>2026-11-20T08:00:59.000Z</updated>
+        <summary type="html"><![CDATA[By Danger, Today in DeFi Founder]]></summary>
+        <author>
+            <name>Today in DeFi</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Lend USDC For 12% APR, Lock 11% APR]]></title>
+        <id>https://news.todayindefi.com/p/lend-usdc-for-12-apr-lock-11-apr</id>
+        <link href="https://news.todayindefi.com/p/lend-usdc-for-12-apr-lock-11-apr"/>
+        <updated>2026-11-19T08:02:09.000Z</updated>
+        <summary type="html"><![CDATA[Selected picks across USD stables and ETH. APYs are current as of today — verify live before entering.]]></summary>
+        <author>
+            <name>Today in DeFi</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[InfiniFi Airdrop Live, Predict.Fun TGE Postponed - Airdrop Alpha]]></title>
+        <id>https://news.todayindefi.com/p/extended-checker-live-predictfun</id>
+        <link href="https://news.todayindefi.com/p/extended-checker-live-predictfun"/>
+        <updated>2026-11-18T08:00:41.000Z</updated>
+        <summary type="html"><![CDATA[Live claims, new points programs, and token launches worth your time.]]></summary>
+        <author>
+            <name>Today in DeFi</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Uniswap and Aero Grew Revenue While $4.1B Left Crypto.]]></title>
+        <id>https://news.todayindefi.com/p/uniswap-and-aero-grew-revenue-while</id>
+        <link href="https://news.todayindefi.com/p/uniswap-and-aero-grew-revenue-while"/>
+        <updated>2026-11-17T08:02:35.000Z</updated>
+        <summary type="html"><![CDATA[Subscribe for daily free DeFi news covering launches, tradable catalysts, and actionable farming opportunities.]]></summary>
+        <author>
+            <name>Today in DeFi</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Variational Opens to Public, Maple’s Co-Founder Resigned]]></title>
+        <id>https://news.todayindefi.com/p/variational-omni-opens-to-public</id>
+        <link href="https://news.todayindefi.com/p/variational-omni-opens-to-public"/>
+        <updated>2026-11-16T08:32:29.000Z</updated>
+        <summary type="html"><![CDATA[Subscribe for daily free DeFi news covering launches, tradable catalysts, and actionable farming opportunities.]]></summary>
+        <author>
+            <name>Today in DeFi</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Lock 8% Stable Yield, Earn 11% From Low Risk LP]]></title>
+        <id>https://news.todayindefi.com/p/lock-8-stable-yield-earn-11-from</id>
+        <link href="https://news.todayindefi.com/p/lock-8-stable-yield-earn-11-from"/>
+        <updated>2026-11-12T08:00:56.000Z</updated>
+        <summary type="html"><![CDATA[Selected picks across USD stables and ETH. APYs are current as of today — verify live before entering.]]></summary>
+        <author>
+            <name>Today in DeFi</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Solana Labs Backed Trading App, Saturn Registration Live - Airdrop Alpha]]></title>
+        <id>https://news.todayindefi.com/p/solana-labs-backed-trading-app-saturn</id>
+        <link href="https://news.todayindefi.com/p/solana-labs-backed-trading-app-saturn"/>
+        <updated>2026-11-11T08:02:15.000Z</updated>
+        <summary type="html"><![CDATA[Today’s News Headlines:]]></summary>
+        <author>
+            <name>Today in DeFi</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Arc Grew Amidst Capital Leaving Crypto]]></title>
+        <id>https://news.todayindefi.com/p/arc-grew-amidst-capital-leaving-crypto</id>
+        <link href="https://news.todayindefi.com/p/arc-grew-amidst-capital-leaving-crypto"/>
+        <updated>2026-11-10T08:05:34.000Z</updated>
+        <summary type="html"><![CDATA[Subscribe for daily free DeFi news covering launches, tradable catalysts, and actionable farming opportunities.]]></summary>
+        <author>
+            <name>Today in DeFi</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Hyperliquid L2 Elysium Launches, US Approves Stock Perps]]></title>
+        <id>https://news.todayindefi.com/p/hyperliquid-l2-elysium-launches-us</id>
+        <link href="https://news.todayindefi.com/p/hyperliquid-l2-elysium-launches-us"/>
+        <updated>2026-11-09T08:03:19.000Z</updated>
+        <summary type="html"><![CDATA[Subscribe for daily free DeFi news covering launches, tradable catalysts, and actionable farming opportunities.]]></summary>
+        <author>
+            <name>Today in DeFi</name>
+        </author>
+    </entry>
 </feed>
