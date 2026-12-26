@@ -1,4 +1,332 @@
 {
-  "sources": [],
+  "sources": [
+    {
+      "title": "Today in DeFi",
+      "feedUrl": "https://todayindefi.substack.com/feed",
+      "siteUrl": "https://news.todayindefi.com",
+      "articles": [
+        {
+          "id": "https://news.todayindefi.com/p/14-on-stables-without-leverage-10",
+          "author": null,
+          "description": "Selected picks across USD stables and ETH. APYs are current as of today — verify live before entering.",
+          "link": "https://news.todayindefi.com/p/14-on-stables-without-leverage-10",
+          "publishedOn": "2026-12-24T08:05:26.000Z",
+          "wordCount": null,
+          "title": "14% on Stables Without Leverage, 10% on PayPal's Dollar",
+          "itunes": {},
+          "enclosure": {
+            "url": "https://substackcdn.com/image/fetch/$s_!BqIL!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F8bee7bd4-3eaa-47d1-a2de-ec483133fcee_1378x767.png",
+            "length": "0",
+            "type": "image/jpeg"
+          },
+          "imageUrl": "https://substackcdn.com/image/fetch/$s_!BqIL!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F8bee7bd4-3eaa-47d1-a2de-ec483133fcee_1378x767.png"
+        },
+        {
+          "id": "https://news.todayindefi.com/p/30-apy-on-a-rwa-backed-stablecoin",
+          "author": "Stephen",
+          "description": "While most stablecoin yields have compressed, we’ve found a farm offering over 30% APY on an asset with one of DeFi's more interesting backing structures.",
+          "link": "https://news.todayindefi.com/p/30-apy-on-a-rwa-backed-stablecoin",
+          "publishedOn": "2026-12-24T06:02:20.000Z",
+          "wordCount": null,
+          "title": "Amplify Fixed Yield For 30%+ APY",
+          "itunes": {},
+          "enclosure": {
+            "url": "https://substack-post-media.s3.amazonaws.com/public/images/fcece41b-8f8b-4f9f-aedb-b28eba8af57f_1920x1080.png",
+            "length": "0",
+            "type": "image/jpeg"
+          },
+          "imageUrl": "https://substack-post-media.s3.amazonaws.com/public/images/fcece41b-8f8b-4f9f-aedb-b28eba8af57f_1920x1080.png"
+        },
+        {
+          "id": "https://news.todayindefi.com/p/ink-launching-token-circle-invests",
+          "author": null,
+          "description": "Today’s News Digest",
+          "link": "https://news.todayindefi.com/p/ink-launching-token-circle-invests",
+          "publishedOn": "2026-12-23T08:01:38.000Z",
+          "wordCount": null,
+          "title": "Ink Launching Token, Circle Invests in Variational",
+          "itunes": {},
+          "enclosure": {
+            "url": "https://substackcdn.com/image/fetch/$s_!BniG!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F35a59f07-fdd0-4cac-87ba-37dbce69a631_1651x922.png",
+            "length": "0",
+            "type": "image/jpeg"
+          },
+          "imageUrl": "https://substackcdn.com/image/fetch/$s_!BniG!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F35a59f07-fdd0-4cac-87ba-37dbce69a631_1651x922.png"
+        },
+        {
+          "id": "https://news.todayindefi.com/p/a-new-perps-exchange-where-you-earn",
+          "author": "Stephen",
+          "description": "A founding engineer from one of crypto’s biggest perp DEXs and a former trader from the world’s largest CFD broker are building a new exchange for stocks, gold, FX, and crypto, with no leverage cap at all.",
+          "link": "https://news.todayindefi.com/p/a-new-perps-exchange-where-you-earn",
+          "publishedOn": "2026-12-23T06:26:33.000Z",
+          "wordCount": null,
+          "title": "A New Perps Exchange Where You Earn the Token by Losing",
+          "itunes": {},
+          "enclosure": {
+            "url": "https://substackcdn.com/image/fetch/$s_!dt_F!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2F68064e58-439d-4544-8945-454648afff7a_400x400.png",
+            "length": "0",
+            "type": "image/jpeg"
+          },
+          "imageUrl": "https://substackcdn.com/image/fetch/$s_!dt_F!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2F68064e58-439d-4544-8945-454648afff7a_400x400.png"
+        },
+        {
+          "id": "https://news.todayindefi.com/p/lighters-perp-share-doubled-in-six",
+          "author": null,
+          "description": "What the on-chain data says about risk this week, and which projects are moving.",
+          "link": "https://news.todayindefi.com/p/lighters-perp-share-doubled-in-six",
+          "publishedOn": "2026-12-22T08:02:11.000Z",
+          "wordCount": null,
+          "title": "Lighter’s Perp Share Doubled in Six Days",
+          "itunes": {},
+          "enclosure": {
+            "url": "https://substackcdn.com/image/fetch/$s_!IuJF!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F4ddf9bfd-3b84-4ce5-a2a5-3436b05ee72e_1091x614.png",
+            "length": "0",
+            "type": "image/jpeg"
+          },
+          "imageUrl": "https://substackcdn.com/image/fetch/$s_!IuJF!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F4ddf9bfd-3b84-4ce5-a2a5-3436b05ee72e_1091x614.png"
+        },
+        {
+          "id": "https://news.todayindefi.com/p/projects-to-watch-and-the-money-making",
+          "author": "Stephen",
+          "description": "Conservative stablecoin yield is still winning.",
+          "link": "https://news.todayindefi.com/p/projects-to-watch-and-the-money-making",
+          "publishedOn": "2026-12-22T06:01:43.000Z",
+          "wordCount": null,
+          "title": "Projects to watch and the money-making opportunities",
+          "itunes": {},
+          "enclosure": {
+            "url": "https://substackcdn.com/image/fetch/$s_!fT45!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F932bcebf-c0aa-402f-b18c-85f468f62c67_1500x753.png",
+            "length": "0",
+            "type": "image/jpeg"
+          },
+          "imageUrl": "https://substackcdn.com/image/fetch/$s_!fT45!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F932bcebf-c0aa-402f-b18c-85f468f62c67_1500x753.png"
+        },
+        {
+          "id": "https://news.todayindefi.com/p/initia-exploited-for-35m-court-shakes",
+          "author": null,
+          "description": "The week’s biggest DeFi stories, hacks and launches, each with an official source.",
+          "link": "https://news.todayindefi.com/p/initia-exploited-for-35m-court-shakes",
+          "publishedOn": "2026-12-21T08:01:53.000Z",
+          "wordCount": null,
+          "title": "Panoptic Pauses After Exploit, Court Shakes Up Ondo's CEO",
+          "itunes": {},
+          "enclosure": {
+            "url": "https://substackcdn.com/image/fetch/$s_!-hXK!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F41f46421-1c09-4248-82a7-f839dc1e11c4_1060x594.png",
+            "length": "0",
+            "type": "image/jpeg"
+          },
+          "imageUrl": "https://substackcdn.com/image/fetch/$s_!-hXK!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F41f46421-1c09-4248-82a7-f839dc1e11c4_1060x594.png"
+        },
+        {
+          "id": "https://news.todayindefi.com/p/premium-guide-stocks-carry-trade",
+          "author": "Stephen",
+          "description": "This week’s alpha: earn yield from the biggest names in tech, without betting on their price.",
+          "link": "https://news.todayindefi.com/p/premium-guide-stocks-carry-trade",
+          "publishedOn": "2026-12-21T06:01:59.000Z",
+          "wordCount": null,
+          "title": "Premium Guide: Stocks Carry Trade on For 20% APY Without Betting on Prices",
+          "itunes": {},
+          "enclosure": {
+            "url": "https://substackcdn.com/image/fetch/$s_!Py9q!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fcf0239c2-ba3a-40ce-8be3-ca4d93b4f078_790x445.png",
+            "length": "0",
+            "type": "image/jpeg"
+          },
+          "imageUrl": "https://substackcdn.com/image/fetch/$s_!Py9q!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fcf0239c2-ba3a-40ce-8be3-ca4d93b4f078_790x445.png"
+        },
+        {
+          "id": "https://news.todayindefi.com/p/20-yields-that-get-paid-in-scary",
+          "author": null,
+          "description": "By Danger, Today in DeFi Founder",
+          "link": "https://news.todayindefi.com/p/20-yields-that-get-paid-in-scary",
+          "publishedOn": "2026-12-18T08:02:17.000Z",
+          "wordCount": null,
+          "title": "20% Yields That Get Paid In Scary Markets",
+          "itunes": {},
+          "enclosure": {
+            "url": "https://substackcdn.com/image/fetch/$s_!5Kur!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F3f9acaa0-cd4a-4aab-8e6f-e06a2ceccbc8_980x550.png",
+            "length": "0",
+            "type": "image/jpeg"
+          },
+          "imageUrl": "https://substackcdn.com/image/fetch/$s_!5Kur!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F3f9acaa0-cd4a-4aab-8e6f-e06a2ceccbc8_980x550.png"
+        },
+        {
+          "id": "https://news.todayindefi.com/p/two-adjusted-risk-farms-for-a-rough",
+          "author": "𝕯𝖆𝖓𝖌𝖊𝖗",
+          "description": "Picked by Danger, Today in DeFi Founder",
+          "link": "https://news.todayindefi.com/p/two-adjusted-risk-farms-for-a-rough",
+          "publishedOn": "2026-12-18T07:20:03.000Z",
+          "wordCount": null,
+          "title": "Two 20%+ Risk-Adjusted Farms for a Rough Market",
+          "itunes": {},
+          "enclosure": {
+            "url": "https://substackcdn.com/image/fetch/$s_!s0gN!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fada8284e-b2eb-4c22-841f-e27b121a014f_1590x1096.png",
+            "length": "0",
+            "type": "image/jpeg"
+          },
+          "imageUrl": "https://substackcdn.com/image/fetch/$s_!s0gN!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fada8284e-b2eb-4c22-841f-e27b121a014f_1590x1096.png"
+        },
+        {
+          "id": "https://news.todayindefi.com/p/low-risk-stable-yields-for-18-apr",
+          "author": null,
+          "description": "Selected picks across USD stables and ETH. APYs are current as of today — verify live before entering.",
+          "link": "https://news.todayindefi.com/p/low-risk-stable-yields-for-18-apr",
+          "publishedOn": "2026-12-17T08:02:00.000Z",
+          "wordCount": null,
+          "title": "Farm 15% Low-Risk Stablecoin Yields",
+          "itunes": {},
+          "enclosure": {
+            "url": "https://substackcdn.com/image/fetch/$s_!cbXn!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F59e15688-aebd-447c-8918-f53c90c29db4_1042x585.png",
+            "length": "0",
+            "type": "image/jpeg"
+          },
+          "imageUrl": "https://substackcdn.com/image/fetch/$s_!cbXn!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F59e15688-aebd-447c-8918-f53c90c29db4_1042x585.png"
+        },
+        {
+          "id": "https://news.todayindefi.com/p/pt-usdat-looping-on-morpho-xlayer",
+          "author": "Stephen",
+          "description": "The short version",
+          "link": "https://news.todayindefi.com/p/pt-usdat-looping-on-morpho-xlayer",
+          "publishedOn": "2026-12-17T05:14:45.000Z",
+          "wordCount": null,
+          "title": "PT USDat Looping on Morpho XLayer For up to 20% APR",
+          "itunes": {},
+          "enclosure": {
+            "url": "https://substackcdn.com/image/fetch/$s_!gKM7!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F9fd55447-9c67-461b-80cb-8501db46c2a2_1241x696.png",
+            "length": "0",
+            "type": "image/jpeg"
+          },
+          "imageUrl": "https://substackcdn.com/image/fetch/$s_!gKM7!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F9fd55447-9c67-461b-80cb-8501db46c2a2_1241x696.png"
+        },
+        {
+          "id": "https://news.todayindefi.com/p/jumper-airdrop-checker-predictfun",
+          "author": null,
+          "description": "Today’s News Digest",
+          "link": "https://news.todayindefi.com/p/jumper-airdrop-checker-predictfun",
+          "publishedOn": "2026-12-16T08:01:55.000Z",
+          "wordCount": null,
+          "title": "Jumper Airdrop Checker, Predict.fun Claims",
+          "itunes": {},
+          "enclosure": {
+            "url": "https://substackcdn.com/image/fetch/$s_!AoPg!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F04c47f5c-041a-419d-80a4-00454eadc710_1240x697.png",
+            "length": "0",
+            "type": "image/jpeg"
+          },
+          "imageUrl": "https://substackcdn.com/image/fetch/$s_!AoPg!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F04c47f5c-041a-419d-80a4-00454eadc710_1240x697.png"
+        },
+        {
+          "id": "https://news.todayindefi.com/p/this-10m-rwa-perp-did-1b-of-volume",
+          "author": "Stephen",
+          "description": "What the on-chain data says about risk this week, and which projects are moving.",
+          "link": "https://news.todayindefi.com/p/this-10m-rwa-perp-did-1b-of-volume",
+          "publishedOn": "2026-12-15T08:04:01.000Z",
+          "wordCount": null,
+          "title": "This $10M RWA Perp did $1B of Volume in a Day",
+          "itunes": {},
+          "enclosure": {
+            "url": "https://substackcdn.com/image/fetch/$s_!4Ahj!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F5e409312-9514-4d8e-b86c-d3b0dc1028a2_941x528.png",
+            "length": "0",
+            "type": "image/jpeg"
+          },
+          "imageUrl": "https://substackcdn.com/image/fetch/$s_!4Ahj!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F5e409312-9514-4d8e-b86c-d3b0dc1028a2_941x528.png"
+        },
+        {
+          "id": "https://news.todayindefi.com/p/hylo-exploited-for-5m-aavenomics",
+          "author": null,
+          "description": "The week’s biggest DeFi stories, hacks and launches, each with an official source.",
+          "link": "https://news.todayindefi.com/p/hylo-exploited-for-5m-aavenomics",
+          "publishedOn": "2026-12-14T08:01:20.000Z",
+          "wordCount": null,
+          "title": "Hylo Exploited for $5M, Aavenomics 3.0 Unveiled",
+          "itunes": {},
+          "enclosure": {
+            "url": "https://substackcdn.com/image/fetch/$s_!hYp_!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F51a26773-31fd-4c6e-8e33-516f6bd7b5eb_1128x635.png",
+            "length": "0",
+            "type": "image/jpeg"
+          },
+          "imageUrl": "https://substackcdn.com/image/fetch/$s_!hYp_!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F51a26773-31fd-4c6e-8e33-516f6bd7b5eb_1128x635.png"
+        },
+        {
+          "id": "https://news.todayindefi.com/p/get-paid-20-to-buy-bitcoin-lower",
+          "author": null,
+          "description": "Option prices doubled in the selloff. Four apps now pay you upfront to buy BTC or ETH at a lower price.",
+          "link": "https://news.todayindefi.com/p/get-paid-20-to-buy-bitcoin-lower",
+          "publishedOn": "2026-12-11T08:00:50.000Z",
+          "wordCount": null,
+          "title": "Get Paid >20% to Buy Bitcoin Lower",
+          "itunes": {},
+          "enclosure": {
+            "url": "https://substackcdn.com/image/fetch/$s_!W7NG!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F271a0b60-1735-4a53-b779-91f873845451_1588x892.png",
+            "length": "0",
+            "type": "image/jpeg"
+          },
+          "imageUrl": "https://substackcdn.com/image/fetch/$s_!W7NG!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F271a0b60-1735-4a53-b779-91f873845451_1588x892.png"
+        },
+        {
+          "id": "https://news.todayindefi.com/p/farm-low-risk-15-stablecoin-yields",
+          "author": null,
+          "description": "Selected picks across USD stables and ETH. APYs are current as of today — verify live before entering.",
+          "link": "https://news.todayindefi.com/p/farm-low-risk-15-stablecoin-yields",
+          "publishedOn": "2026-12-10T08:01:47.000Z",
+          "wordCount": null,
+          "title": "Farm Low-risk 15% Stablecoin Yields",
+          "itunes": {},
+          "enclosure": {
+            "url": "https://substackcdn.com/image/fetch/$s_!qd80!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc19360b9-d7b0-4416-88f6-3b09697147cd_2066x1156.png",
+            "length": "0",
+            "type": "image/jpeg"
+          },
+          "imageUrl": "https://substackcdn.com/image/fetch/$s_!qd80!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc19360b9-d7b0-4416-88f6-3b09697147cd_2066x1156.png"
+        },
+        {
+          "id": "https://news.todayindefi.com/p/saturn-tge-today-tether-invests-in",
+          "author": null,
+          "description": "Today’s News Digest",
+          "link": "https://news.todayindefi.com/p/saturn-tge-today-tether-invests-in",
+          "publishedOn": "2026-12-09T08:00:40.000Z",
+          "wordCount": null,
+          "title": "Saturn TGE Today, Tether Invests in Ethena",
+          "itunes": {},
+          "enclosure": {
+            "url": "https://substackcdn.com/image/fetch/$s_!gdif!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fbf6c6343-0618-459d-833e-31dd137ed889_1027x576.png",
+            "length": "0",
+            "type": "image/jpeg"
+          },
+          "imageUrl": "https://substackcdn.com/image/fetch/$s_!gdif!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fbf6c6343-0618-459d-833e-31dd137ed889_1027x576.png"
+        },
+        {
+          "id": "https://news.todayindefi.com/p/aave-and-hyperliquid-achieve-record",
+          "author": null,
+          "description": "What the on-chain data says about risk this week, and which projects are moving.",
+          "link": "https://news.todayindefi.com/p/aave-and-hyperliquid-achieve-record",
+          "publishedOn": "2026-12-08T08:01:52.000Z",
+          "wordCount": null,
+          "title": "Aave and Hyperliquid Achieve Record High Fees",
+          "itunes": {},
+          "enclosure": {
+            "url": "https://substackcdn.com/image/fetch/$s_!cp3a!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F29032c79-c486-45ad-9da5-43fbc005262d_1016x569.png",
+            "length": "0",
+            "type": "image/jpeg"
+          },
+          "imageUrl": "https://substackcdn.com/image/fetch/$s_!cp3a!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F29032c79-c486-45ad-9da5-43fbc005262d_1016x569.png"
+        },
+        {
+          "id": "https://news.todayindefi.com/p/bitcoin-and-ethereum-developers-accelerate",
+          "author": null,
+          "description": "The week’s biggest DeFi stories, hacks and launches, each with an official source.",
+          "link": "https://news.todayindefi.com/p/bitcoin-and-ethereum-developers-accelerate",
+          "publishedOn": "2026-12-07T08:00:34.000Z",
+          "wordCount": null,
+          "title": "Bitcoin and Ethereum Developers Accelerate Quantum Proof Security",
+          "itunes": {},
+          "enclosure": {
+            "url": "https://substackcdn.com/image/fetch/$s_!p3l5!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F8ad12476-b76e-481e-91d7-91fb1033a8a0_920x516.png",
+            "length": "0",
+            "type": "image/jpeg"
+          },
+          "imageUrl": "https://substackcdn.com/image/fetch/$s_!p3l5!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F8ad12476-b76e-481e-91d7-91fb1033a8a0_920x516.png"
+        }
+      ]
+    }
+  ],
   "cliVersion": "1.15.1"
 }
